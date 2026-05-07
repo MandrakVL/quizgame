@@ -1,16 +1,27 @@
-# React + Vite
+# Quiz de Jogos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um projeto de quiz interativo desenvolvido com React, onde o jogador pode testar seus conhecimentos sobre diferentes jogos famosos.
 
-Currently, two official plugins are available:
+<img width="1582" height="850" alt="quizImage0" src="https://github.com/user-attachments/assets/a2f24756-7818-474f-b528-20e3d4d4de4c" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<img width="1580" height="850" alt="quizImage1" src="https://github.com/user-attachments/assets/c9b938ee-9a34-42c9-a1b6-2851469f715a" />
 
-## React Compiler
+O sistema possui perguntas de múltipla escolha, contador de tempo, sistema de vidas e tela de vitória/derrota, trazendo uma experiência dinâmica e divertida.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##🚀 Funcionalidades
 
-## Expanding the ESLint configuration
+🎯 Quiz com perguntas sobre jogos
+⏱️ Sistema de tempo
+❤️ Sistema de chances/vidas
+📊 Contador de perguntas
+🎮 Seleção de jogos
+❌ Tela de derrota
+✅ Tela de conclusão
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##🛠️ Tecnologias utilizadas
+
+React
+JavaScript
+Styled Components
+React Router DOM
+Vite
