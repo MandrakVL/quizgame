@@ -8,7 +8,7 @@ Um projeto de quiz interativo desenvolvido com React, onde o jogador pode testar
 
 O sistema possui perguntas de múltipla escolha, contador de tempo, sistema de vidas e tela de vitória/derrota, trazendo uma experiência dinâmica e divertida.
 
-##🚀 Funcionalidades
+🚀 Funcionalidades
 
 🎯 Quiz com perguntas sobre jogos
 ⏱️ Sistema de tempo
@@ -18,7 +18,7 @@ O sistema possui perguntas de múltipla escolha, contador de tempo, sistema de v
 ❌ Tela de derrota
 ✅ Tela de conclusão
 
-##🛠️ Tecnologias utilizadas
+🛠️ Tecnologias utilizadas
 
 React
 JavaScript
